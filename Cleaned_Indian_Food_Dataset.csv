@@ -1,0 +1,6 @@
+id,name,ingredients,protein_g,calories,saturated_fat_g,tags,prep_time_min,steps
+1,Aloo Gobi,"potato, cauliflower, spices, tomato",5.0,150.0,2.0,"vegetarian, healthy",30,"Boil potatoes, cook cauliflower, mix spices."
+2,Paneer Tikka,"paneer, yogurt, spices, bell pepper",15.0,300.0,12.0,"vegetarian, snack, high protein",45,"Marinate paneer, grill, serve hot."
+3,Chicken Curry,"chicken, onion, tomato, spices, oil",25.0,400.0,8.0,"non-vegetarian, high protein",60,"Cook chicken, prepare gravy, simmer."
+4,Vegetable Biryani,"rice, carrot, peas, beans, spices",8.0,350.0,4.0,"vegetarian, healthy, main course",40,"Cook rice, mix vegetables, steam."
+5,Dal Makhani,"black lentils, butter, cream, spices",12.0,450.0,15.0,"vegetarian",120,"Slow cook lentils, add cream, serve."

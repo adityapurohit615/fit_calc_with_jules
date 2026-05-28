@@ -1,0 +1,6 @@
+pandas
+python-dotenv
+sentence-transformers
+faiss-cpu
+rapidfuzz
+pydantic
